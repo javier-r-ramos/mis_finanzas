@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Mis Finanzas">
+<meta name="theme-color" content="#0f3b46">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="app.css">
+<title>Mis Finanzas</title>
+<script src="app.js" defer></script>
+</head>
+<body>
+<div id="lock"><div class="lockbox"><img class="logo" src="icon-192.png" alt=""><h2>Mis Finanzas</h2><p>Cargando…</p></div></div>
+<div id="app" class="hidden">
+<header><h1 id="ttl">Inicio</h1><div class="mnav" id="mnav"></div></header>
+<main id="view"></main>
+<button id="fab" aria-label="Nuevo movimiento">+</button>
+<nav id="tabs">
+  <button data-t="inicio" class="on"><span>🏠</span>Inicio</button>
+  <button data-t="movs"><span>↕️</span>Movimientos</button>
+  <button data-t="pres"><span>🎯</span>Presupuesto</button>
+  <button data-t="cuentas"><span>🏦</span>Cuentas</button>
+  <button data-t="patri"><span>💎</span>Patrimonio</button>
+</nav>
+</div>
+<div id="sheet" class="hidden"><div class="bd"></div><div class="panel"><div class="grab"></div><div id="sb"></div></div></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="fileIn" accept="application/json,.json" hidden>
+<noscript>Activa JavaScript para usar Mis Finanzas.</noscript>
+</body>
+</html>
